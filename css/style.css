@@ -2,7 +2,7 @@
 
 :root{
     --accent-color: #ff3e3e; /*Rojo Neón*/
---velvet-gradient: linear-gradient(45_deg_, #ff3e3e , #7a0000 );
+--velvet-gradient: linear-gradient(45deg, #ff3e3e , #7a0000 );
 --gold-color: #d4af37 ;
 }
 
