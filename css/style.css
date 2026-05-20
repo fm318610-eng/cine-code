@@ -41,3 +41,12 @@ main{
 .fond{
     background-color: var(--accent-color);
 }
+
+/*Estilos del carousel principal*/
+img-banner{
+    height: 80vh;
+}
+
+.carousel-control-prev-icon,.carousel-control-next-icon{
+    filter: invert(1);
+}
