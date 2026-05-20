@@ -50,3 +50,8 @@ img-banner{
 .carousel-control-prev-icon,.carousel-control-next-icon{
     filter: invert(1);
 }
+
+.btn-velvet{
+    background: var(--velvet-gradient);
+    border: none;
+}
