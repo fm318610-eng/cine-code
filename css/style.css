@@ -55,3 +55,18 @@ img-banner{
     background: var(--velvet-gradient);
     border: none;
 }
+
+.horarios{
+   border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    border-radius: 7px;
+    font-family: "consolas", sans-serif;
+    
+    
+}
+
+.cartt{
+    font-family: "Bebas Neue";
+    font-size: 4rem;
+    color: var(--accent-color);
+}
