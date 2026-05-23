@@ -70,3 +70,9 @@ img-banner{
     font-size: 4rem;
     color: var(--accent-color);
 }
+
+
+.precios{
+    color: var(--gold-color);
+    font-family: "Bebas Neue";
+}
