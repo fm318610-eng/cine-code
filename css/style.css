@@ -62,6 +62,10 @@ img-banner{
     border-radius: 7px;
     font-family: "consolas", sans-serif;
     
+    &:hover{
+        background-color: var(--accent-color);
+        color:black;
+    }
     
 }
 
@@ -76,3 +80,17 @@ img-banner{
     color: var(--gold-color);
     font-family: "Bebas Neue";
 }
+
+
+
+.card:hover{
+    transform: scale(1.08);
+    border-color: var(--gold-color);
+    padding: 7px;
+    z-index: 3;
+    transform: scale(1.1);
+    background-color: black;
+    box-shadow: 0 0 15px var(--gold-color);
+}
+
+
